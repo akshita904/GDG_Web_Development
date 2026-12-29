@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card">
+        <h1 id="name">AKSHITA PANT</h1>
+        <hr>
+        <p class="introduction">
+            Hello , I am a first year student here at IGDTUW
+            I am an easy-going person I always appreciate good food ,music, company of my close friends or family , 
+            I am always in the search for a good movie or series to binge-watch
+        </p>
+        <h3>My Hobbies</h3>
+        <ul>
+          <li id="green">Photography</li>
+          <li id="red">Calligraphy</li>
+          <li id="purple">Listening to Music</li>
+        </ul>
+    </div>
+</body>
+</html>
